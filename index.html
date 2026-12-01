@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Caio Savoldi | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+    <nav aria-label="Menu principal">
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="sobre">
+        <img src="img/foto.jpg" alt="Foto de Caio Savoldi" class="foto">
+        <div>
+            <h1>Caio Savoldi</h1>
+            <p>Escreva aqui sua formação, seus interesses e suas aspirações.</p>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+        <div class="carrossel">
+            <button class="seta" id="anterior" aria-label="Projeto anterior">&#9664;</button>
+            <div class="trilho" id="trilho">
+                <a class="card" href="https://github.com/CaioSavoldi/gerenciador-gastos" target="_blank" rel="noopener">
+                    <h3>Gerenciador de Gastos</h3>
+                    <p>App de terminal em Python que registra despesas e salva os dados em JSON. Usei funções, listas, dicionários e manipulação de arquivos.</p>
+                </a>
+                <a class="card" href="#" target="_blank" rel="noopener">
+                    <h3>Site UNES</h3>
+                    <p>Site institucional fictício de uma faculdade, feito só com HTML, CSS e JavaScript puro e publicado no GitHub.</p>
+                </a>
+                <a class="card" href="#" target="_blank" rel="noopener">
+                    <h3>Heróis da Web</h3>
+                    <p>Site do projeto de extensão sobre bullying e cyberbullying infantil, apresentado em uma escola. Foco em conteúdo claro e acessível.</p>
+                </a>
+            </div>
+            <button class="seta" id="proximo" aria-label="Próximo projeto">&#9654;</button>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skills">
+            <li class="skill">
+                <span class="skill-nome">Python</span>
+                <div class="barra" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                    <div class="nivel" style="width: 50%"></div>
+                </div>
+                <span class="skill-valor">50%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">HTML</span>
+                <div class="barra" role="progressbar" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+                    <div class="nivel" style="width: 60%"></div>
+                </div>
+                <span class="skill-valor">60%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">CSS</span>
+                <div class="barra" role="progressbar" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55">
+                    <div class="nivel" style="width: 55%"></div>
+                </div>
+                <span class="skill-valor">55%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">Git e GitHub</span>
+                <div class="barra" role="progressbar" aria-label="Git e GitHub" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                    <div class="nivel" style="width: 50%"></div>
+                </div>
+                <span class="skill-valor">50%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">Java</span>
+                <div class="barra" role="progressbar" aria-label="Java" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">
+                    <div class="nivel" style="width: 40%"></div>
+                </div>
+                <span class="skill-valor">40%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">API REST</span>
+                <div class="barra" role="progressbar" aria-label="API REST" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
+                    <div class="nivel" style="width: 35%"></div>
+                </div>
+                <span class="skill-valor">35%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">Linux</span>
+                <div class="barra" role="progressbar" aria-label="Linux" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
+                    <div class="nivel" style="width: 35%"></div>
+                </div>
+                <span class="skill-valor">35%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">Docker</span>
+                <div class="barra" role="progressbar" aria-label="Docker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+                    <div class="nivel" style="width: 25%"></div>
+                </div>
+                <span class="skill-valor">25%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">React</span>
+                <div class="barra" role="progressbar" aria-label="React" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20">
+                    <div class="nivel" style="width: 20%"></div>
+                </div>
+                <span class="skill-valor">20%</span>
+            </li>
+            <li class="skill">
+                <span class="skill-nome">Pipeline (CI/CD)</span>
+                <div class="barra" role="progressbar" aria-label="Pipeline (CI/CD)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20">
+                    <div class="nivel" style="width: 20%"></div>
+                </div>
+                <span class="skill-valor">20%</span>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <div class="contato">
+            <div class="mapa">
+                <iframe title="Mapa mostrando o estado de Pernambuco" src="https://www.google.com/maps?q=Pernambuco,Brasil&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <form id="formulario" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name" required>
+                    <span class="erro" id="erro-nome" role="alert"></span>
+                </div>
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <span class="erro" id="erro-email" role="alert"></span>
+                </div>
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    <span class="erro" id="erro-mensagem" role="alert"></span>
+                </div>
+                <div class="botoes">
+                    <button type="submit">Enviar</button>
+                    <button type="reset" class="secundario">Limpar</button>
+                </div>
+                <p id="retorno" role="status"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Caio Savoldi © 2026. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
