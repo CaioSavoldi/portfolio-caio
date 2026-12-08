@@ -4,7 +4,7 @@
     --borda: #30363d;
     --texto: #e6edf3;
     --texto-suave: #9da7b3;
-    --destaque: #3fb950;
+    --destaque: #7c3aed;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -247,4 +247,65 @@ button.secundario {
 @media (min-width: 768px) {
     .contato { grid-template-columns: 1fr 1fr; }
     .mapa iframe { height: 100%; min-height: 340px; }
+}
+
+#sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.menu { position: relative; display: inline-block; }
+.menu summary { cursor: pointer; padding: 10px 16px; list-style: none; }
+.menu ul {
+    position: absolute; top: 100%; left: 0; z-index: 10;
+    display: flex; flex-direction: column; gap: 0;
+    min-width: 160px; margin: 0; padding: 8px 0;
+    background: #222; list-style: none; border-radius: 6px;
+}
+.menu a { display: block; padding: 10px 16px; color: #fff; }
+
+:root { --destaque: #a78bfa; --rosa: #f472b6; --azul: #38bdf8; }
+
+body {
+    background: linear-gradient(160deg, #0d1117, #1e1b4b, #0d1117) fixed;
+}
+.topo {
+    z-index: 20;
+    background: linear-gradient(90deg, #4c1d95, #9d174d, #1e3a8a);
+}
+.menu summary { color: #fff; font-weight: bold; }
+.menu ul { background: #1e1b4b; border: 1px solid var(--destaque); }
+.menu a:hover { background: #7c3aed; }
+
+h1, h2 {
+    width: fit-content;
+    background: linear-gradient(90deg, var(--destaque), var(--rosa), var(--azul));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.foto {
+    width: 200px;
+    height: 200px;
+    border: 4px solid transparent;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #a78bfa, #38bdf8) border-box;
+    box-shadow: 10px 10px 0 #4c1d95;
+    transform: rotate(-3deg);
+    transition: transform 0.3s;
+}
+.foto:hover { transform: rotate(0deg); }
+
+.card { border-top: 4px solid var(--destaque); }
+.card:nth-child(2) { border-top-color: var(--rosa); }
+.card:nth-child(3) { border-top-color: var(--azul); }
+.card:hover { box-shadow: 0 8px 24px rgba(167, 139, 250, 0.35); }
+
+.nivel { background: linear-gradient(90deg, #7c3aed, var(--rosa), var(--azul)); }
+
+button[type="submit"] {
+    border: none;
+    color: #fff;
+    background: linear-gradient(90deg, #7c3aed, #db2777);
 }

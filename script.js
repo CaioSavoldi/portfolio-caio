@@ -67,3 +67,7 @@ formulario.addEventListener("reset", () => {
         mostrarErro(document.getElementById(id), "");
     });
 });
+
+document.querySelectorAll('.menu a').forEach(link => {
+    link.addEventListener('click', () => document.querySelector('.menu').open = false);
+});
