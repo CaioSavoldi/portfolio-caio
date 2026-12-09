@@ -196,16 +196,51 @@ footer {
 }
 
 .barra {
-    height: 6px;
+    height: 10px;
     background: #1f242c;
-    border-radius: 3px;
+    border-radius: 5px;
     overflow: hidden;
 }
 
 .nivel {
+    position: relative;
     height: 100%;
     background: var(--destaque);
-    border-radius: 3px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.nivel::before,
+.nivel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-repeat: repeat-x;
+    pointer-events: none;
+}
+
+.nivel::before {
+    --onda: 40px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12' viewBox='0 0 40 12'%3E%3Cpath d='M0 6 Q10 1 20 6 T40 6' fill='none' stroke='white' stroke-opacity='.4' stroke-width='2'/%3E%3C/svg%3E");
+    background-size: 40px 10px;
+    animation: onda 2.4s linear infinite;
+}
+
+.nivel::after {
+    --onda: 56px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='12' viewBox='0 0 56 12'%3E%3Cpath d='M0 7 Q14 2 28 7 T56 7 V12 H0 Z' fill='white' fill-opacity='.14'/%3E%3C/svg%3E");
+    background-size: 56px 10px;
+    animation: onda 5s linear infinite;
+}
+
+.skill:nth-child(3n) .nivel::before { animation-delay: -0.8s; }
+.skill:nth-child(3n) .nivel::after { animation-delay: -1.6s; }
+.skill:nth-child(3n + 2) .nivel::before { animation-delay: -1.5s; }
+.skill:nth-child(3n + 2) .nivel::after { animation-delay: -2.7s; }
+
+@keyframes onda {
+    from { background-position-x: 0; }
+    to { background-position-x: var(--onda); }
 }
 
 .skill-valor {
@@ -314,5 +349,5 @@ button.secundario {
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    * { transition: none !important; }
+    * { transition: none !important; animation: none !important; }
 }
