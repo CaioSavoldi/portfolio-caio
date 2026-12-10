@@ -330,6 +330,13 @@ button.secundario {
     color: var(--destaque);
 }
 
+button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.oculto { display: none; }
+
 #retorno {
     margin-top: 1rem;
     color: var(--destaque);

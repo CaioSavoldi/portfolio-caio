@@ -13,6 +13,9 @@ proximo.addEventListener("click", () => rolar(1));
 const formulario = document.getElementById("formulario");
 const retorno = document.getElementById("retorno");
 
+// Crie seu formulário em https://formspree.io e cole a URL dele aqui.
+const FORM_ENDPOINT = "https://formspree.io/f/mbgygrnp";
+
 function mostrarErro(campo, mensagem) {
     document.getElementById("erro-" + campo.id).textContent = mensagem;
     campo.parentElement.classList.toggle("invalido", mensagem !== "");
@@ -52,20 +55,50 @@ function validar() {
     return valido;
 }
 
-formulario.addEventListener("submit", (evento) => {
+function limparErros() {
+    ["nome", "email", "mensagem"].forEach((id) => {
+        mostrarErro(document.getElementById(id), "");
+    });
+}
+
+formulario.addEventListener("submit", async (evento) => {
     evento.preventDefault();
     retorno.textContent = "";
-    if (validar()) {
-        retorno.textContent = "Mensagem enviada com sucesso! Obrigado pelo contato.";
+
+    if (!validar()) return;
+
+    if (FORM_ENDPOINT.includes("SEU_ID")) {
+        retorno.textContent = "Formulário ainda não configurado: troque SEU_ID em script.js.";
+        return;
+    }
+
+    const botao = formulario.querySelector('button[type="submit"]');
+    botao.disabled = true;
+    botao.textContent = "Enviando...";
+
+    try {
+        const resposta = await fetch(FORM_ENDPOINT, {
+            method: "POST",
+            body: new FormData(formulario),
+            headers: { Accept: "application/json" },
+        });
+
+        if (!resposta.ok) throw new Error("Falha no envio");
+
         formulario.reset();
+        limparErros();
+        retorno.textContent = "Mensagem enviada com sucesso! Obrigado pelo contato.";
+    } catch (erro) {
+        retorno.textContent = "Não foi possível enviar agora. Tente de novo ou fale comigo pelo GitHub.";
+    } finally {
+        botao.disabled = false;
+        botao.textContent = "Enviar";
     }
 });
 
 formulario.addEventListener("reset", () => {
     retorno.textContent = "";
-    ["nome", "email", "mensagem"].forEach((id) => {
-        mostrarErro(document.getElementById(id), "");
-    });
+    limparErros();
 });
 
 document.querySelectorAll('.menu a').forEach(link => {

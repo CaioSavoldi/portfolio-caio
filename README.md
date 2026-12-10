@@ -46,7 +46,14 @@ portfolio-caio/
 
 ## Observação
 
-O formulário de contato valida os campos e mostra a confirmação na tela, mas ainda não envia a mensagem para um servidor.
+O formulário de contato envia as mensagens pelo [Formspree](https://formspree.io). Para ativar:
+
+1. Crie uma conta no Formspree e um novo formulário.
+2. Copie a URL do tipo `https://formspree.io/f/xxxxxxxx`.
+3. Em `script.js`, troque `SEU_ID` pelo seu ID.
+4. Confirme o e-mail de ativação que o Formspree enviar.
+
+O plano grátis aceita até 50 envios por mês. Até configurar, o formulário mostra um aviso em vez de enviar.
 
 ## Autor
 
