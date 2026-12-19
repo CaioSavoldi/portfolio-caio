@@ -8,7 +8,7 @@ Página de perfil pessoal e portfólio desenvolvida na disciplina de Programaç�
 
 - **Sobre:** apresentação com foto, formação, interesses e objetivo de carreira.
 - **Portfólio:** carrossel com projetos próprios e links para cada um.
-- **Skills:** barras de progresso com o nível em cada tecnologia.
+- **Skills:** lista das tecnologias que venho usando.
 - **Contato:** mapa do Google (apenas o estado, sem endereço) e formulário com validação em JavaScript.
 
 ## Tecnologias
@@ -22,7 +22,7 @@ Página de perfil pessoal e portfólio desenvolvida na disciplina de Programaç�
 
 - Tema escuro com contraste pensado para boa legibilidade.
 - Layout responsivo para celular, tablet e desktop.
-- Acessibilidade: tags semânticas, textos alternativos, rótulos nos campos e atributos ARIA nas barras de skills e nas mensagens de erro.
+- Acessibilidade: tags semânticas, textos alternativos, rótulos nos campos e mensagens de erro acessíveis.
 - Formulário com validação de nome, e-mail e mensagem antes do envio.
 
 ## Como rodar localmente
